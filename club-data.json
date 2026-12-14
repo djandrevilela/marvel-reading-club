@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:26:22.851Z",
+  "updatedAt": "2026-12-14T16:40:57.999Z",
   "users": [
     {
       "id": "andre",
@@ -334,7 +334,10 @@
         "222": true,
         "223": true,
         "224": true,
-        "225": true
+        "225": true,
+        "226": true,
+        "227": true,
+        "228": true
       }
     },
     "filipe": {
