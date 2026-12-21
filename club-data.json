@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T09:16:58.439Z",
+  "updatedAt": "2026-12-21T09:17:01.237Z",
   "users": [
     {
       "id": "andre",
@@ -115,7 +115,10 @@
         "92": true,
         "93": true,
         "94": true,
-        "95": true
+        "95": true,
+        "96": true,
+        "97": true,
+        "98": true
       },
       "movies": {
         "1": true,
